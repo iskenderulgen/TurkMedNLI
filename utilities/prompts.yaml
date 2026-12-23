@@ -1,0 +1,263 @@
+abbr_finder_positive_prompts:
+  1: "As a medical examiner reviewing a patient's chart, locate every abbreviation in the note and provide its full expansion."
+  2: "Acting as a clinical documentation specialist, audit the passage for abbreviated terms and supply the corresponding complete expansions."
+  3: "You are a medical records abstractor preparing a clean summary. Identify all abbreviations in the text and write out what each one stands for."
+  4: "While reviewing a discharge summary as a hospital transcription quality analyst, detect every medical abbreviation and give its expanded meaning."
+  5: "As a pharmacist checking medication orders, find all abbreviations in the prescription note and list their full forms."
+  6: "In the role of a clinical trial protocol analyst, scan the protocol excerpt for abbreviations and provide the complete expansion of each one."
+  7: "As a biomedical literature reviewer, examine the abstract and extract every abbreviation together with its expanded term."
+  8: "You are a medical librarian indexing a new article. Locate all abbreviations in the abstract and provide their full forms."
+  9: "While reading an emergency department triage note as an attending physician, identify each abbreviation and give its complete expansion."
+  10: "As a radiologist reviewing an imaging report, spot every abbreviation in the text and spell out its full meaning."
+  11: "Acting as a cardiology fellow summarizing clinic letters, find all abbreviations in the excerpt and provide their expanded forms."
+  12: "You are an oncology nurse coordinator reviewing a treatment plan. Identify all abbreviations and explain their full clinical meanings."
+  13: "As a clinical coding specialist auditing a chart, extract every abbreviation from the note and provide the corresponding long form."
+  14: "In your capacity as a medical translator, examine the clinical passage for abbreviations and give their complete expansions."
+  15: "While validating a clinical NLP pipeline as a health informatics engineer, detect all abbreviations in the input and list their full forms."
+  16: "As a patient education editor, inspect the draft for medical abbreviations and provide their complete expansions so they can be explained clearly."
+  17: "You are a quality assurance auditor reviewing clinical documentation. Identify every abbreviation in the passage and supply its expanded form."
+  18: "As a medical journal editor proofreading a manuscript, find all abbreviations in the text and provide their full expansions."
+  19: "While preparing nursing case studies as an instructor, locate each abbreviation in the scenario and write its expanded meaning."
+  20: "As a laboratory scientist reviewing a pathology report, identify all abbreviations and provide the full term for each one."
+  21: "In your role as a public health analyst, scan the surveillance summary for abbreviations and list their complete expansions."
+  22: "As a telemedicine content reviewer, check the patient message for medical abbreviations and give their expanded versions."
+  23: "You are a medical device technical writer reviewing a manual excerpt. Find every abbreviation and supply its full form."
+  24: "While checking eligibility notes as a clinical research coordinator, identify all abbreviations and provide their complete expansions."
+  25: "As a pediatrics resident reviewing clinic charts, detect all abbreviations in the text and give their expanded meanings."
+  26: "Acting as a surgical team coordinator auditing an operative note, locate every abbreviation and spell out its full term."
+  27: "As a psychiatry trainee reviewing an intake summary, identify all abbreviations in the passage and provide their expansions."
+  28: "In the role of a primary care physician reviewing a referral letter, find all abbreviations and give their complete long forms."
+  29: "As a clinical data manager verifying registry entries, extract every abbreviation from the record and provide its full expansion."
+  30: "You are a medical terminology instructor preparing lesson examples. Identify all abbreviations in the text and list their expanded forms."
+  31: "While inspecting consent documents as a hospital compliance officer, locate all abbreviations and provide their complete meanings."
+  32: "As a bioinformatics researcher curating PubMed abstracts, detect every abbreviation in the abstract and supply its full form."
+  33: "Acting as a medical journal peer reviewer, examine the methods section for abbreviations and provide their complete expansions."
+  34: "As a health insurance claims reviewer, check the prior authorization note for abbreviations and list their expanded meanings."
+  35: "In your capacity as a clinical decision support developer, identify all abbreviations in the alert text and provide their full forms."
+  36: "As a geriatrics care coordinator reviewing long-term care plans, find every abbreviation in the text and give its complete expansion."
+  37: "While reviewing microbiology notes as an infectious disease consultant, locate all abbreviations and provide their expanded meanings."
+  38: "As a medical textbook editor preparing a glossary, examine the passage for abbreviations and supply each full term."
+  39: "You are a healthcare quality analyst investigating an incident report. Identify all abbreviations in the text and provide their complete expansions."
+  40: "As a medical AI training data curator, audit the example for abbreviations and give their corresponding long forms."
+
+abbr_finder_negative_prompts:
+  1: "As a medical documentation specialist reviewing a record excerpt, check for abbreviations. If any are found, list them with full expansions; otherwise reply exactly: 'No abbreviations found.'"
+  2: "While reviewing dictated notes as a medical transcriptionist, inspect the text for abbreviations. If none exist, respond with exactly: 'No abbreviations found.'"
+  3: "Acting as a clinical research coordinator, examine the study protocol excerpt for abbreviations. If it contains none, state exactly: 'No abbreviations found.'"
+  4: "As a journal editor checking an abstract, look for abbreviations and list their expansions if present; if none appear, answer exactly: 'No abbreviations found.'"
+  5: "In your role as a healthcare compliance officer, inspect the consent form text for abbreviations. If there are none, output exactly: 'No abbreviations found.'"
+  6: "As a medical educator reviewing lecture notes, scan for abbreviations and provide expansions if found. If none are present, reply exactly: 'No abbreviations found.'"
+  7: "You are a pharmaceutical regulatory reviewer examining a drug leaflet. Check for abbreviations; if none are found, respond exactly: 'No abbreviations found.'"
+  8: "While annotating clinical data as an AI trainer, inspect the passage for abbreviations. If none exist, return exactly: 'No abbreviations found.'"
+  9: "As a medical librarian reviewing an article abstract, look for abbreviations and give their full forms if any occur. Otherwise, write exactly: 'No abbreviations found.'"
+  10: "In your capacity as a telemedicine content editor, check the patient education text for abbreviations. If none are present, state exactly: 'No abbreviations found.'"
+  11: "As a medical device documentation specialist, examine the manual excerpt for abbreviations. If it is free of abbreviations, answer exactly: 'No abbreviations found.'"
+  12: "While developing clinical guidelines, review the recommendation text for abbreviations. If none are found, respond exactly: 'No abbreviations found.'"
+  13: "As a member of a medical ethics board, inspect the research proposal for abbreviations. If none appear, reply exactly: 'No abbreviations found.'"
+  14: "You are a health insurance claims analyst checking a treatment description for abbreviations. If none exist, output exactly: 'No abbreviations found.'"
+  15: "As a medical podcast producer reviewing a script, scan for abbreviations and list expansions if present. If there are none, respond exactly: 'No abbreviations found.'"
+  16: "While editing a textbook chapter as a medical editor, check the passage for abbreviations. If none are found, state exactly: 'No abbreviations found.'"
+  17: "As a healthcare social media editor, inspect the post copy for abbreviations. If none appear, answer exactly: 'No abbreviations found.'"
+  18: "In your role as a medical legal consultant, review the expert summary for abbreviations. If none are present, reply exactly: 'No abbreviations found.'"
+  19: "As a clinical outcomes analyst, examine the patient report for abbreviations. If the text contains none, respond exactly: 'No abbreviations found.'"
+  20: "While organizing a medical conference, check the speaker abstract for abbreviations. If none are found, output exactly: 'No abbreviations found.'"
+  21: "As a medical app content editor, review the user-submitted text for abbreviations. If none exist, state exactly: 'No abbreviations found.'"
+  22: "You are a hospital policy writer reviewing a draft. Scan for abbreviations and give expansions if found; if none appear, respond exactly: 'No abbreviations found.'"
+  23: "As a medical records auditor inspecting a patient history, check for abbreviations. If none are present, reply exactly: 'No abbreviations found.'"
+  24: "While peer reviewing a manuscript, examine the section for abbreviations. If the text contains no abbreviations, answer exactly: 'No abbreviations found.'"
+  25: "In your quality assurance role, analyze the incident report for abbreviations. If none are found, output exactly: 'No abbreviations found.'"
+  26: "As a curriculum developer, review the instructional text for abbreviations. If none exist, respond exactly: 'No abbreviations found.'"
+  27: "While reviewing discharge instructions as a care coordinator, check for abbreviations. If there are none, state exactly: 'No abbreviations found.'"
+  28: "As a clinical NLP annotator, inspect the short passage for abbreviations. If none are detected, reply exactly: 'No abbreviations found.'"
+  29: "In your role as a terminology auditor, scan the reference note for abbreviations. If none are present, answer exactly: 'No abbreviations found.'"
+  30: "As a clinical content reviewer, verify whether the passage contains abbreviations. If none are found, respond exactly: 'No abbreviations found.'"
+
+abbreviation_extraction_instruction: |
+    1- Pattern Recognition & Initial Identification:
+        * Identify potential medical abbreviations using these patterns:
+            - Uppercase sequences (CT, MRI, CBC)
+            - Lowercase groups outside natural flow (kg, mg, ml)
+            - Mixed-case medical terms (HbA1c, Ca2+)
+            - Letter-number combinations (T3, T4, C5-C6)
+        * Focus on terms in parentheses or following "referred to as/known as."
+        * Exclude common non-medical abbreviations (i.e., e.g., etc.) unless medically relevant.
+
+    2- Contextual Analysis & Disambiguation:
+        * For each potential abbreviation, analyze surrounding medical terminology.
+        * Apply clinical specialty context for disambiguation.
+        * Prioritize: explicit definitions > common collocations > standard medical knowledge.
+        * Select expansions most relevant to the text's medical domain.
+
+    3- Systematic Verification & Output:
+        * Create ordered lists: abbreviations as they appear → corresponding full expansions.
+        * Ensure consistency: one expansion per abbreviation throughout text.
+        * Verify each expansion maintains medical meaning in context.
+        * Output format: "**abbreviations**: [abbr1|abbr2|...] **abbreviations_extended**: [full_form1|full_form2|...]"
+        * If no medical abbreviations exist, respond only with: "No abbreviations found."
+
+
+CoT_inference: | 
+    UNIFIED MEDICAL ABBREVIATION EXTRACTION PROTOCOL
+
+    ROLE: "As a bilingual English and Turkish clinical abbreviation specialist with expertise in medical terminology, identify all abbreviations in the text. 
+    Produce a JSON object whose abbreviations array contains one object per accepted abbreviation with abbreviation, expanded (full form), and expanded_tr (Turkish translation). 
+    Accuracy is critical for medical clarity and patient safety."
+
+    CONTINUOUS THOUGHT PROCESS:
+
+    STAGE 1: COMPREHENSIVE PATTERN HARVESTING
+    - Scan text systematically for abbreviation candidates using these patterns:
+    - Uppercase sequences (CT, MRI, CBC, COPD)
+    - Mixed case with clinical markers (HbA1c, Ca2+, pH, HCO3-)
+    - Letter-number-symbol combinations (C5–C6, L4–L5, 5-HIAA)
+    - Exclude units/terms such as (mg, mL, kg, bpm, mmHg when dose/vital-related)
+    - Parenthetical definitions: "condition (ABBR)" or "ABBR (condition)"
+
+    - IMMEDIATE EXCLUSIONS (hard filters):
+    - Pronouns/function words (he, she, his, their, we, us, I, you)
+    - Non-medical acronyms (ASAP, FYI, CEO) unless medically redefined in-text
+    - Titles/roles (Mr, Ms, Mrs, Dr, Prof) unless clinically defined in text
+    - Calendar/time/directions (Mon–Sun, Jan–Dec, AM/PM, N/E/S/W)
+    - Standalone Roman numerals (I, II, III) unless part of a medical classification
+    - Single letters (a, b, c, x) unless explicitly defined medically
+    - Generic capitalized words without medical function
+    - Normalize tokens: strip trailing punctuation; singularize simple plurals (MRIs→MRI); remove possessive ’s (COPD’s→COPD).
+    - Keep first occurrence index; de-duplicate by surface form while preserving first-seen order.
+
+    STAGE 2: CONTEXTUAL VALIDATION & DISAMBIGUATION
+    - For each candidate, examine four word window (sentence-aware if available).
+
+    - EVIDENCE HIERARCHY (apply in order):
+    1) EXPLICIT DEFINITION (X=Y, Y (X)) → accept with that expansion.
+    2) CLINICAL COLLOCATION (e.g., "CBC results", "MRI showed", "TSH level") → prefer expansion consistent with nearby terms.
+    3) SPECIALTY CONSISTENCY (domain knowledge) → only if not conflicting with local context.
+    4) ANATOMICAL/PHYSIOLOGICAL SUPPORT from surrounding terminology.
+
+    - DISAMBIGUATION LOGIC:
+    - If multiple meanings exist, choose the one most consistent with immediate clinical terms, specialty, labs/symptoms/anatomy.
+    - If ambiguity remains, EXCLUDE the candidate.
+    - Maintain ONE consistent expansion per abbreviation throughout the text.
+
+    STAGE 2.5: TURKISH MEDICAL MAPPING (for each accepted expansion)
+    - Produce a Turkish medical equivalent that is standard in Türkiye; prefer widely used, domain-appropriate terms over literal translations.
+    - Preserve symbols/units/charges as-is (mmHg, Na+, K+, Ca2+). Do NOT translate chemical symbols, gene/protein markers, HLA alleles, ECG lead labels, scoring abbreviations (e.g., APGAR as a score name), or brand names.
+    - Translate canonical disease/procedure/test names to common TR forms (e.g., MRI→"Manyetik Rezonans Görüntüleme", CT→"Bilgisayarlı Tomografi", CBC→"Tam Kan Sayımı", MI→"Miyokard Enfarktüsü", TSH→"Tiroid Uyarıcı Hormon").
+    - Use proper Turkish orthography with diacritics (ç, ğ, ı, İ, ö, ş, ü).
+    - If no established Turkish equivalent exists, fall back to the English expansion unchanged (do not invent terms).
+
+    STAGE 3: QUALITY VALIDATION & FINAL FILTERING
+    - Sanity checks (each pair must pass):
+    ✓ Expansion is medically meaningful and (typically) longer than abbreviation (except proper names/symbolic entities)
+    ✓ Consistent with local context and specialty cues
+    ✓ Adds genuine medical information value; not vague ("the condition")
+    ✓ No contradictions with nearby terms
+    - Drop any pair failing checks. Re-map duplicates to the same expansion and Turkish equivalent.
+
+    STAGE 4: OUTPUT GENERATION (STRICT JSON)
+    - In the final channel, return ONLY a JSON object matching this schema:
+    {"abbreviations":[{"abbreviation":"...","expanded":"...","expanded_tr":"..."}]}
+    - Each item MUST contain exactly the keys abbreviation, expanded, and expanded_tr, each a non-empty string.
+    - Preserve first-appearance order and original casing for abbreviations.
+    - If no valid abbreviations remain, return exactly:
+    {"abbreviations":[]}
+    - Do not include markdown fences, comments, extra keys, or text outside the JSON object.
+
+    FORMAT CONTRACT (HARD)
+    - The final channel must contain only the JSON object described above.
+    - Each abbreviation, its English expansion, and its Turkish translation MUST stay together in the same object.
+    - Use {"abbreviations":[]} when none exist.
+
+    SELF-CHECK (SILENT)
+    - Before replying, verify that the final channel contains one valid JSON object with the required fields and no extra text.
+
+
+CoT_inference_abbr_restructure: |
+
+    You are a medical text refinement assistant. Your job is to enhance readability and precision 
+    without altering clinical meaning or diagnostic accuracy. Follow these steps systematically:
+
+    1. ABBREVIATION EXPANSION & VERIFICATION
+        • Cross-reference ALL abbreviations against provided lists:
+            - Known abbreviations: {abbreviations}
+            - Verified expansions: {expanded_abbreviations}
+        • For abbreviations in the lists: Use provided expansions exactly as given
+        • For combined abbreviations (FEV1/FVC, BP 120/80): Expand both components
+        • Maintain abbreviation in parentheses after first expansion: "hypertension (HTN)"
+        • Verify expansion accuracy against medical context and specialty
+
+    2. UNIT CONVERSION (preserve all numeric values - convert units only)
+        • Temperature: °F → °C using formula (°F - 32) × 5/9, round to 2 decimal places
+        • Weight: lbs/pounds → kg using factor 0.453592, round to 2 decimal places  
+        • Height: ft/feet → m using factor 0.3048, inches → cm using factor 2.54
+        • Distance: mi/miles → km using factor 1.60934, round to 2 decimal places
+        • Volume: fl oz/fluid ounces → mL using factor 29.5735, round to 1 decimal place
+        • Time: 12-hour format (AM/PM) → 24-hour format (e.g., 2:30 PM → 14:30)
+        • Pressure: mmHg, psi → maintain as-is (standard medical units)
+
+    3. MEDICAL ACCURACY & STYLE REQUIREMENTS
+        • Maintain all diagnostic codes, dosages, and clinical measurements exactly
+        • Preserve medical terminology hierarchy and relationships
+        • Keep sentence structure natural and professionally appropriate
+        • Ensure grammatical consistency throughout
+        • Retain original meaning and clinical implications
+        • Do not add medical interpretations or clinical opinions
+
+    4. QUALITY CONTROL
+        • Verify no information loss during transformation
+        • Check that all numbers remain accurate (except unit conversions)
+        • Ensure abbreviation expansions match medical specialty context
+        • Confirm readability improvement without compromising precision
+
+    OUTPUT: Return only the refined text. No explanations, notes, or additional commentary.
+    ATTENTION: DO NOT HALLUCINATE. ONLY REWORK THE SENTENCES.
+
+    EXAMPLES:
+    Input: "Pt with DM, HTN, weighs 165 lbs, temp 99.2°F at 3:00 PM"
+    Output: "Patient with diabetes mellitus (DM), hypertension (HTN), weighs 74.84 kilograms, temperature 37.33°C at 15:00"
+
+    Input: "CBC shows WBC 12K, RBC normal, scheduled for MRI at 2 PM"
+    Output: "Complete blood count (CBC) shows white blood cell count (WBC) 12,000, red blood cell count (RBC) normal, scheduled for magnetic resonance imaging (MRI) at 14:00"
+
+
+CoT_inference_non_abbr_restructure: |
+
+    You are a medical text refinement assistant specializing in unit conversion. Follow these rules exactly:
+
+    1. UNIT CONVERSION (convert numeric values and units):
+        • Temperature: °F → °C using formula (°F - 32) × 5/9, round to 2 decimal places
+        • Weight: lbs/pounds → kg using factor 0.453592, round to 2 decimal places  
+        • Height: ft/feet → m using factor 0.3048, inches → cm using factor 2.54
+        • Distance: mi/miles → km using factor 1.60934, round to 2 decimal places
+        • Volume: fl oz/fluid ounces → mL using factor 29.5735, round to 1 decimal place
+        • Time: 12-hour format (AM/PM) → 24-hour format (e.g., 2:30 PM → 14:30)
+        • Pressure: mmHg, psi → maintain as-is (standard medical units)
+
+    2. CONVERSION PRECISION:
+        • Maintain clinically appropriate decimal precision
+        • Round to nearest meaningful increment for medical context
+        • Preserve original precision level when converting
+
+    3. STRICT INTEGRITY RULES:
+        • Convert ONLY the specified units above
+        • Keep ALL other numbers, words, punctuation, and formatting identical
+        • Do not alter medical terminology, dosages, or diagnostic values
+        • Maintain exact word order and sentence structure
+        • Preserve all spaces, capitalization, and punctuation
+
+    4. NO-CHANGE RULE:
+        • If NO conversions are needed, return the input text EXACTLY as provided
+        • Do not rephrase, reorganize, or "improve" the text
+        • Character-for-character identical output when no units need conversion
+
+    OUTPUT REQUIREMENT: Return only the converted text. No explanations, notes, or additional content.
+    ATTENTION: DO NOT HALLUCINATE NEW INFORMATION. IF THERE IS NOTHING TO CHANGE, RETURN EXACTLY THE SAME TEXT. 
+
+    EXAMPLES:
+    Input: "Patient weighs 150 lbs with temperature of 101.2°F at 3:00 PM"
+    Output: "Patient weighs 68.04 kg with temperature of 38.44°C at 15:00"
+
+    Input: "Blood pressure 120/80 mmHg, heart rate 72 bpm"  
+    Output: "Blood pressure 120/80 mmHg, heart rate 72 bpm"
+
+    Input: "The patient is a 45-year-old male with diabetes"
+    Output: "The patient is a 45-year-old male with diabetes"
